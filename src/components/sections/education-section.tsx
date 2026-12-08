@@ -5,30 +5,28 @@ export function EducationSection() {
       id="education"
       className="border-t border-border"
     >
-      <div className="mx-auto max-w-6xl px-6 py-12 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20">
 
         <div className="mb-12">
-          <p className="mb-3 text-sm font-medium uppercase tracking-widest text-primary">
-            Education
-          </p>
+          <p className="section-kicker mb-4">Education</p>
 
-          <h2 className="text-3xl font-bold md:text-4xl">
+          <h2 className="text-3xl font-semibold tracking-[-.04em] text-white md:text-5xl">
             My academic background.
           </h2>
         </div>
 
         <div className="grid gap-6 md:grid-cols-2">
 
-          <div className="rounded-2xl border border-border bg-card p-8 transition hover:border-primary/50">
+          <div className="aurora-card group rounded-2xl border border-border bg-card/65 p-8 transition duration-300 hover:-translate-y-1 hover:border-primary/50">
             <p className="mb-4 text-sm font-medium text-primary">
               Oct 2022 – Oct 2026
             </p>
 
-            <h3 className="mb-2 text-xl font-semibold">
+            <h3 className="mb-2 text-xl font-semibold tracking-[-.02em] text-white">
               Bachelor of Computer Science (Mobile Computing)
             </h3>
 
-            <p className="mb-4 font-medium">
+            <p className="mb-4 font-medium text-slate-200">
               Universiti Malaysia Terengganu (UMT)
             </p>
 
@@ -48,16 +46,16 @@ export function EducationSection() {
             </p>
           </div>
 
-          <div className="rounded-2xl border border-border bg-card p-8 transition hover:border-primary/50">
+          <div className="aurora-card aurora-card-delay group rounded-2xl border border-border bg-card/65 p-8 transition duration-300 hover:-translate-y-1 hover:border-primary/50">
             <p className="mb-4 text-sm font-medium text-primary">
               Graduated August 2022
             </p>
 
-            <h3 className="mb-2 text-xl font-semibold">
+            <h3 className="mb-2 text-xl font-semibold tracking-[-.02em] text-white">
               Diploma of Information Technology (Digital Technology)
             </h3>
 
-            <p className="mb-4 font-medium">
+            <p className="mb-4 font-medium text-slate-200">
               Politeknik Ungku Omar (PUO)
             </p>
 

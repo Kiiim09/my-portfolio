@@ -10,7 +10,7 @@ import { ContactSection } from "@/components/sections/contact-section";
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
+    <main className="site-shell min-h-screen overflow-hidden bg-background text-foreground">
 
       <Navbar />
 

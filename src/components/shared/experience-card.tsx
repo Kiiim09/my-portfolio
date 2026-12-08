@@ -14,9 +14,9 @@ export function ExperienceCard({
   description,
 }: ExperienceCardProps) {
   return (
-    <div className="grid gap-6 rounded-2xl border border-border bg-card p-7 md:grid-cols-[220px_1fr]">
-      <div>
-        <p className="font-medium text-primary">
+    <div className="aurora-card group grid gap-6 rounded-2xl border border-border bg-card/60 p-7 transition duration-300 hover:-translate-y-1 hover:border-primary/40 hover:bg-card/90 md:grid-cols-[220px_1fr]">
+      <div className="border-b border-border pb-5 md:border-b-0 md:border-r md:pb-0 md:pr-6">
+        <p className="font-mono text-sm font-medium text-primary">
           {period}
         </p>
 
@@ -26,7 +26,7 @@ export function ExperienceCard({
       </div>
 
       <div>
-        <h3 className="text-xl font-semibold">
+        <h3 className="text-xl font-semibold tracking-[-.02em] text-white">
           {role}
         </h3>
 

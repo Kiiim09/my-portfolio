@@ -6,9 +6,9 @@ export function SkillsSection() {
   return (
     <section
       id="skills"
-      className="border-t border-border bg-card/30"
+      className="border-y border-border bg-[#091827]/70"
     >
-      <div className="mx-auto max-w-6xl px-6 py-12 sm:py-16 lg:py-20">
+      <div className="mx-auto max-w-7xl px-6 py-12 sm:py-16 lg:py-20">
 
         <div className="mb-12">
           <SectionHeader
